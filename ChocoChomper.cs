@@ -1,1 +1,17 @@
-Console.WriteLine(@"sdgbksjgb");
+Console.WriteLine(@"  __________ ");
+Console.WriteLine(@" /          \");
+Console.WriteLine(@"| \________/ |");
+Console.WriteLine(@"|     ____   |");
+Console.WriteLine(@"|     \   \  |");
+Console.WriteLine(@" \_____^+^^+/");
+Console.WriteLine(@"      ||\___\");
+Console.WriteLine(@"     //\\");
+Console.WriteLine(@"    //||\\");
+Console.WriteLine(@"   // || \\");
+Console.WriteLine(@"  //  ||  \\");
+Console.WriteLine(@"      ||");
+Console.WriteLine(@"      ||");
+Console.WriteLine(@"     //\\");
+Console.WriteLine(@"    //  \\");
+Console.WriteLine(@"   //    \\");
+Console.WriteLine(@"  //      \\");
