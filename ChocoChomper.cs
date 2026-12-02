@@ -10,7 +10,7 @@ Console.WriteLine(@"                        \___________________/               
 Console.WriteLine(@"                       _______|     |_______                ");
 Console.WriteLine(@"                      /  _____))   ((_____  \               ");
 Console.WriteLine(@"                     /  /  ___|-----|____ \  \              ");
-Console.WriteLine(@"                     |  | |              | |  |             ");
+Console.WriteLine(@"                     |__| |              | |__|             ");
 Console.WriteLine(@"                      \  \|   I LOVE     |/  /              ");
 Console.WriteLine(@"                       \__|   CHOCO!     |__/               ");
 Console.WriteLine(@"                          |              |                  ");
