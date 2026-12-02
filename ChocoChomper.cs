@@ -41,3 +41,26 @@ Console.WriteLine(@"                             |__|  |__|                     
 Console.WriteLine(@"                                                            ");
 Console.WriteLine(@"                                                            ");
 Console.WriteLine(@"                                                            ");
+Console.WriteLine(@"        ________");
+Console.WriteLine(@"      /          \ ");
+Console.WriteLine(@"     |  \_______/ |");
+Console.WriteLine(@"     |   ______   |");
+Console.WriteLine(@"     |  /      \  |     ___    ");
+Console.WriteLine(@"      \ \______/ /     |   |   ");
+Console.WriteLine(@"       \________/    -_|_-_|_    ");
+Console.WriteLine(@"            |__________|   | -    ");
+Console.WriteLine(@"           /|          |___|     ");
+Console.WriteLine(@"          / |");
+Console.WriteLine(@"         /  |");
+Console.WriteLine(@"        /   |");
+Console.WriteLine(@"            |");
+Console.WriteLine(@"            |");
+Console.WriteLine(@"           / \");
+Console.WriteLine(@"          /   \");
+Console.WriteLine(@"         /     \");
+
+Console.WriteLine(@"    _");
+Console.WriteLine(@"   / |");
+Console.WriteLine(@"  |  |");
+Console.WriteLine(@"  |  |");
+Console.WriteLine(@"   \_|");
