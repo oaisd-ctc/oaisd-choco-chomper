@@ -29,4 +29,8 @@ while (chocoLevel > 0)
     {
         Console.WriteLine("You finished a candy bar!");
     }
+    if (chocoLevel < 0)
+    {
+        Console.WriteLine("You were too greedy and ate the wrapper. You choked and died.");
+    }
 }
