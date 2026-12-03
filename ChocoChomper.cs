@@ -41,3 +41,64 @@
 // Console.WriteLine(@"                                                            ");
 // Console.WriteLine(@"                                                            ");
 // Console.WriteLine(@"                                                            ");
+Random chokingChance = new Random();
+int rand = chokingChance.Next(1, 6);
+
+if (rand >= 5)
+{
+    Console.WriteLine(@"              ___________________");
+    Console.WriteLine(@"             /   ____________    \");
+    Console.WriteLine(@"            /                     \");
+    Console.WriteLine(@"            |   (O)        (O)    |");
+    Console.WriteLine(@"            |        _____        |");
+    Console.WriteLine(@"            |       /     \       |");
+    Console.WriteLine(@"            |       |     |       |");
+    Console.WriteLine(@"            \       \ ___ /       /");
+    Console.WriteLine(@"             \___________________/");
+    Console.WriteLine(@"             _______|     |_______");
+    Console.WriteLine(@"            /  _____))   ((_____  \");
+    Console.WriteLine(@"           /  /  ___|-----|____ \  \");
+    Console.WriteLine(@"           |__| |              | |__|");
+    Console.WriteLine(@"            \  \|   I LOVE     |/  /");
+    Console.WriteLine(@"             \__|   CHOCO!     |__/");
+    Console.WriteLine(@"                |              |");
+    Console.WriteLine(@"                |______________|");
+    Console.WriteLine(@"                \______________/");
+    Console.WriteLine(@"                   |  |  |  |");
+    Console.WriteLine(@"                   |  |  |  |");
+    Console.WriteLine(@"                   |  |  |  |");
+    Console.WriteLine(@"                   |__|  |__|");
+    Console.WriteLine("You were too ambitious and choked on your bite.");
+    Console.WriteLine("Game over.");
+}
+
+Random allergyChance = new Random();
+int allergyRand = allergyChance.Next(1, 16);
+
+if (allergyRand >= 15)
+{
+    Console.WriteLine(@"              ___________________");
+    Console.WriteLine(@"             /   ____________    \");
+    Console.WriteLine(@"            /                     \");
+    Console.WriteLine(@"            |   (O)        (O)    |");
+    Console.WriteLine(@"            |        _____        |");
+    Console.WriteLine(@"            |       /     \       |");
+    Console.WriteLine(@"            |       |     |       |");
+    Console.WriteLine(@"            \       \ ___ /       /");
+    Console.WriteLine(@"             \___________________/");
+    Console.WriteLine(@"             _______|     |_______");
+    Console.WriteLine(@"            /  _____))   ((_____  \");
+    Console.WriteLine(@"           /  /  ___|-----|____ \  \");
+    Console.WriteLine(@"           |__| |              | |__|");
+    Console.WriteLine(@"            \  \|   I LOVE     |/  /");
+    Console.WriteLine(@"             \__|   CHOCO!     |__/");
+    Console.WriteLine(@"                |              |");
+    Console.WriteLine(@"                |______________|");
+    Console.WriteLine(@"                \______________/");
+    Console.WriteLine(@"                   |  |  |  |");
+    Console.WriteLine(@"                   |  |  |  |");
+    Console.WriteLine(@"                   |  |  |  |");
+    Console.WriteLine(@"                   |__|  |__|");
+    Console.WriteLine("You were allergic to chocolate and died of anaphylactic shock.");
+    Console.WriteLine("Game over.");
+}
